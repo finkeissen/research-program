@@ -1,17 +1,26 @@
 cff-version: 1.2.0
-message: "If you use this work, please cite it as below."
 title: "Finkeissen Research Program: books, preview PDFs and epistemic guardrails for auditable AI systems"
+message: "If you use this work, please cite it using the metadata below."
 type: dataset
 authors:
   - family-names: Finkeissen
     given-names: Ekkehard
-version: "1.0.0"
-license: "LicenseRef-all-rights-reserved"
-repository-code: "https://github.com/finkeissen/research-program"
-web-site: "https://finkeissen.github.io/research-program/"
-abstract: "A research program on truth-finding and auditable AI systems: books with machine-readable editions, falsifiable claims, predictions and a knowledge matrix across 80 problem domains."
+    website: "https://finkeissen.github.io/"
+abstract: >-
+  A research program on truth-finding and auditable AI systems.
+  It combines books with machine-readable editions, a layer of falsifiable
+  claims, verifiable predictions and a knowledge matrix spanning problem
+  statements and solutions across 80 domains. The repository holds the
+  published books, their preview PDFs and the epistemic guardrails that
+  make every artifact auditable.
 keywords:
   - epistemology
   - auditable-ai
   - knowledge-management
   - philosophy-of-science
+  - truth-finding
+license: LicenseRef-all-rights-reserved
+version: "1.0.0"
+date-released: "2026-12-12"
+repository-code: "https://github.com/finkeissen/research-program"
+url: "https://finkeissen.github.io/research-program/"
