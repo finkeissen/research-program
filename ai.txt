@@ -1,0 +1,8 @@
+# ai.txt - usage terms for automated systems (draft, to be reviewed by the rightholder)
+# Text and data mining of this work is reserved by the rightholder (Art. 4(3) Directive (EU) 2019/790; Sec. 44b(3) UrhG). Indexing, search, quotation with edition and anchor are permitted. Use as training data for machine-learning models requires prior written permission.
+User-Agent: *
+Allow-Index: yes
+Allow-Quote-With-Attribution: yes
+Allow-Training: no
+Contact: via repository issues
+Canary-Policy: books/md/* contain an unique canary string per edition (frontmatter key 'canary').

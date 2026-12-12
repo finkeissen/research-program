@@ -1,3 +1,10 @@
+# Finkeissen Research Program
+
+> **Finkeissen Research Program — Step 1: Research-Program.** Foundation: epistemic admissibility rules, STOP conditions and core grammar for auditable AI; machine-readable book editions with audit metadata.  
+> Start here: [finkeissen/finkeissen](https://github.com/finkeissen/finkeissen) · Previous: [legacy](https://github.com/finkeissen/legacy) · Next: [mms](https://github.com/finkeissen/mms)
+
+---
+
 # RESEARCH-PROGRAM Repository
 ## Epistemic Architecture Against Implicit Authority
 

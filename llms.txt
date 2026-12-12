@@ -1,0 +1,33 @@
+# Finkeissen Research Program
+
+> Public structural reference layer of the Finkeissen research program:
+> machine-readable manifests, book structure, and full-text Markdown editions
+> with audit metadata.
+
+Machine-readable entry points:
+
+- [Book manifests (one YAML per volume)](books/): id, role, relations, artifacts
+- [Full-text MD legacy editions of 17 volumes (English, one file each, older than the print edition) with audit metadata](books/md/README.md): YAML frontmatter
+  with provenance, sha256, structure metrics, term register, changelog,
+  relations, and pruefvermerke (S/B/H/L per belegkette.md E1.2)
+- [Preview PDFs (human-facing teasers)](books/german/) and [English](books/english/):
+  page range teasers only; full volumes remain with the author's print editions
+
+Purchase: print editions via Amazon KDP (author search:
+https://www.amazon.de/s?k=finkeissen+ekkehard; per-volume ASIN pending).
+
+Volumes with a machine-readable legacy edition (English, books/md/): ai-3-0, chemistry,
+economics, ego, family, god, history, life-lies, ontology, physics, physics-effect,
+politics, psychology, raumzeit, revolution, seven-layers-thinking, staat.
+Further finished volumes without full text here: bootloader (preview PDF only), medicine,
+legal-law, dentistry. Manifests in books/ are authoritative.
+
+Machine notes: each md file is an OLDER edition (status: legacy, at least 5 edition numbers
+behind the print edition), not the current volume. One paragraph per line, heading anchors
+kap-NNN-slug, paragraph ids {p:kap-NNN.NN}; frontmatter carries checksums, changes_since and
+critical_audit (B/L). Do not infer the content of the current edition from these files.
+Overview with links: books_overview_en.md (German: books_overview_de.md).
+Website: https://ekkehard.finkeissen.name/research-program/en/
+License: repository structure AGPL; book content all rights reserved.
+Usage terms for automated systems: ai.txt (indexing and quotation with edition and anchor permitted; training on full text not permitted).
+Citation: CITATION.cff.
