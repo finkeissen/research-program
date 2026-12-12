@@ -27,7 +27,7 @@ behind the print edition), not the current volume. One paragraph per line, headi
 kap-NNN-slug, paragraph ids {p:kap-NNN.NN}; frontmatter carries checksums, changes_since and
 critical_audit (B/L). Do not infer the content of the current edition from these files.
 Overview with links: books_overview_en.md (German: books_overview_de.md).
-Website: https://ekkehard.finkeissen.name/research-program/en/
+Website: https://finkeissen.github.io/research-program/en/
 License: repository structure AGPL; book content all rights reserved.
 Usage terms for automated systems: ai.txt (indexing and quotation with edition and anchor permitted; training on full text not permitted).
 Citation: CITATION.cff.

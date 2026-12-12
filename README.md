@@ -208,6 +208,9 @@ Its effects appear indirectly in MMS behavior,
 Matrix structure,
 and the presence of STOP.
 
+Public hub (books, preview PDFs, editions):
+https://finkeissen.github.io/research-program/
+
 ---
 
 ## License
