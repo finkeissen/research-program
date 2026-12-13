@@ -40,6 +40,10 @@ relations:
     - ego
 
 artifacts:
+  fulltext-md:
+    medium: github
+    description: machine-readable legacy edition 52 (current print edition 64) with audit metadata
+    url: https://github.com/finkeissen/research-program/blob/main/books/md/52_psychology_en_legacy.md
   book:
     medium: print
     distributor: amazon

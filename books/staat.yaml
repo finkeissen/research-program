@@ -34,6 +34,10 @@ relations:
     - economics
 
 artifacts:
+  fulltext-md:
+    medium: github
+    description: machine-readable legacy edition 59 (current print edition 70) with audit metadata
+    url: https://github.com/finkeissen/research-program/blob/main/books/md/59_staat_en_legacy.md
   references:
     preview-de:
       medium: github

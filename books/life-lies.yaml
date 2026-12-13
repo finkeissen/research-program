@@ -29,6 +29,10 @@ relations:
   informs:
     - psychology
 artifacts:
+  fulltext-md:
+    medium: github
+    description: machine-readable legacy edition 94 (current print edition A5) with audit metadata
+    url: https://github.com/finkeissen/research-program/blob/main/books/md/94_life-lies_en_legacy.md
   references:
     preview-de:
       medium: github

@@ -26,3 +26,7 @@ relations:
   informed-by:
     - politics
 artifacts:
+  fulltext-md:
+    medium: github
+    description: machine-readable legacy edition 95 (current print edition A6) with audit metadata
+    url: https://github.com/finkeissen/research-program/blob/main/books/md/95_revolution_en_legacy.md

@@ -29,6 +29,10 @@ relations:
   enables:
     - language
 artifacts:
+  fulltext-md:
+    medium: github
+    description: machine-readable legacy edition F4 (current print edition G0) with audit metadata
+    url: https://github.com/finkeissen/research-program/blob/main/books/md/F4_ontology_en_legacy.md
   references:
     preview-de:
       medium: github

@@ -30,6 +30,10 @@ relations:
     - psychology
     - economics
 artifacts:
+  fulltext-md:
+    medium: github
+    description: machine-readable legacy edition I0 (current print edition J1) with audit metadata
+    url: https://github.com/finkeissen/research-program/blob/main/books/md/I0_family_en_legacy.md
   references:
     preview-de:
       medium: github

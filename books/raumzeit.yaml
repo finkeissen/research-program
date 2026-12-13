@@ -32,6 +32,10 @@ relations:
     - ontology
 
 artifacts:
+  fulltext-md:
+    medium: github
+    description: machine-readable legacy edition 95 (current print edition B4) with audit metadata
+    url: https://github.com/finkeissen/research-program/blob/main/books/md/95_raumzeit_en_legacy.md
   references:
     preview-de:
       medium: github

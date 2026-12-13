@@ -41,6 +41,10 @@ relations:
     - ego
 
 artifacts:
+  fulltext-md:
+    medium: github
+    description: machine-readable full-text edition with audit metadata
+    url: https://github.com/finkeissen/research-program/blob/main/books/md/49_ai-3-0_en_legacy.md
   book:
     medium: print
     distributor: amazon

@@ -41,6 +41,10 @@ relations:
     - ai-3-0
 
 artifacts:
+  fulltext-md:
+    medium: github
+    description: machine-readable legacy edition J7 (current print edition K8) with audit metadata
+    url: https://github.com/finkeissen/research-program/blob/main/books/md/J7_ego_en_legacy.md
   book:
     medium: print
     distributor: amazon

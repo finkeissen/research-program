@@ -30,6 +30,10 @@ relations:
   informs:
     - ontology
 artifacts:
+  fulltext-md:
+    medium: github
+    description: machine-readable legacy edition 52 (current print edition 58) with audit metadata
+    url: https://github.com/finkeissen/research-program/blob/main/books/md/52_physics_en_legacy.md
   references:
     preview-de:
       medium: github

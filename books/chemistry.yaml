@@ -25,6 +25,10 @@ relations:
   derives-from:
     - physics
 artifacts:
+  fulltext-md:
+    medium: github
+    description: machine-readable legacy edition 39 (current print edition 45) with audit metadata
+    url: https://github.com/finkeissen/research-program/blob/main/books/md/39_chemistry_en_legacy.md
   references:
     preview-de:
       medium: github
